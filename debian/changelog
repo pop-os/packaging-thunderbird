@@ -1,3 +1,10 @@
+thunderbird (2:153.9.0esr) jammy; urgency=medium
+
+  * https://www.mozilla.org/en-US/thunderbird/153.9.0esr/releasenotes/
+  * https://hg-edge.mozilla.org/releases/comm-esr153/log/4ece9c6f78bcb06ca1215873994a5cae37b7685b
+
+ -- Levi Portenier <levi@system76.com>  Tue, 08 Dec 2026 13:06:18 -0700
+
 thunderbird (2:153.8.0esr) jammy; urgency=medium
 
   * https://www.mozilla.org/en-US/thunderbird/153.8.0esr/releasenotes/
